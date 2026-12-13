@@ -9,7 +9,7 @@ Hi, I'm Thomas.
 
 I'm a software developer based in Western North Carolina and a founding engineer at [Membrane](https://membrane.io), where we're building a platform for programmable tools and automations.
 
-I spend most of my days writing Rust and TypeScript. Lately I've been learning more about Wasm, containers, and JS runtimes.
+I spend most of my days writing Rust and TypeScript.
 
 Outside programming, I [climb](https://www.mountainproject.com/user/200179390/thomas-seeley), [backpack](/tags/trip-report/), and travel when I can.
 
