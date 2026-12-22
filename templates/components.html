@@ -16,3 +16,6 @@
     {% if description %}<meta property="og:description" content="{{ description }}" />{% endif %}
     <meta name="twitter:card" content="summary_large_image" />
   {% endcomponent meta %}
+  {% component sally() -%}
+    <aside class="sally" aria-label="Sally says">{{ body | markdown(inline=true) | safe }}</aside>
+  {% endcomponent sally %}

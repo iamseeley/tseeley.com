@@ -2,14 +2,14 @@
   "name": "sally",
   "type": "dark",
   "colors": {
-    "editor.background": "#1c1b1a",
+    "editor.background": "#382a23",
     "editor.foreground": "#e8e4dc"
   },
   "tokenColors": [
     {
       "name": "Comment",
       "scope": ["comment", "punctuation.definition.comment"],
-      "settings": { "foreground": "#77726a", "fontStyle": "italic" }
+      "settings": { "foreground": "#a2938a", "fontStyle": "italic" }
     },
     {
       "name": "String",
@@ -107,12 +107,12 @@
     {
       "name": "Punctuation",
       "scope": ["punctuation", "meta.brace", "punctuation.definition.string"],
-      "settings": { "foreground": "#77726a" }
+      "settings": { "foreground": "#a2938a" }
     },
     {
       "name": "Separator",
       "scope": ["punctuation.separator", "punctuation.terminator"],
-      "settings": { "foreground": "#77726a" }
+      "settings": { "foreground": "#a2938a" }
     },
     {
       "name": "Markdown heading",

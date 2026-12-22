@@ -27,7 +27,9 @@
   </head>
   <body>
     <header>
-      <a class="site-name" href="{{ get_url(path='@/_index.md') }}">Thomas Seeley</a>
+      <a class="site-name"
+         href="{{ get_url(path='@/_index.md') }}"
+         aria-label="Thomas Seeley">{{<icon name="wordmark"/>}}</a>
     </header>
     {% set root = get_section(path="_index.md") %}
     <nav>
@@ -46,18 +48,16 @@
       {% endblock content %}
     </main>
     <footer>
-      <p>
-        <a href="{{ get_url(path='@/about.md') }}">{{ config.author }}</a>
-        © {{ now() | date(format="%Y") }} &ndash;
-        {% set license = config.extra.license %}
-        <a class="license"
-           href="{{ license.url }}"
-           rel="license external"
-           title="{{ license.name }}"
-           aria-label="{{ license.name }}">
-          {% for i in license.icons %}{{<icon name={i}/>}}{% endfor %}
-        </a>
-      </p>
+      <a href="{{ get_url(path='@/about.md') }}">{{ config.author }}</a>
+      © {{ now() | date(format="%Y") }} &ndash;
+      {% set license = config.extra.license %}
+      <a class="license"
+         href="{{ license.url }}"
+         rel="license external"
+         title="{{ license.name }}"
+         aria-label="{{ license.name }}">
+        {% for i in license.icons %}{{<icon name={i}/>}}{% endfor %}
+      </a>
     </footer>
   </body>
 </html>

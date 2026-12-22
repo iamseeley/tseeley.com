@@ -9,9 +9,9 @@ The site's [style guide](#style-guide) and [colophon](#colophon).
 
 ### Typography
 
-The site uses [Georgia](https://en.wikipedia.org/wiki/Georgia_%28typeface%29) for the body and [Menlo](<https://en.wikipedia.org/wiki/Menlo_(typeface)>) for code. Text is sized relative to the browser's default font size.
+The site uses [Charter](https://en.wikipedia.org/wiki/Bitstream_Charter) for the body and the system monospace font for code. Text is sized relative to the browser's default font size.
 
-I use three relative text sizes: `sm: 0.875rem`, `lg: 1.25rem`, and `xl: 2rem`.
+I use two relative text sizes: `sm: 0.875rem` and `lg: 1.25rem`.
 
 ### Headings
 
@@ -53,16 +53,16 @@ If I get something wrong, I'll ~~strike it through~~.
 
 ### Links
 
-On hover, a link's text decoration indicates its destination:
+A link's underline indicates its destination:
 
 - **Internal links** get a solid underline, like [this link to posts](/posts/)
 - **External links** get a dotted underline, like [this link to djot](https://djot.net/)
 
-Links in body copy use the accent color; other links inherit the color of the surrounding text.
+Links in body copy use the accent color and are always underlined; the underline thickens on hover. Other links inherit the color of the surrounding text and only show their underline on hover.
 
 ### Code
 
-Both inline code, like `fn main()`, and code blocks are set in Menlo.
+Both inline code, like `fn main()`, and code blocks are set in the system monospace font.
 
 ```rust
 fn main() {
@@ -78,13 +78,13 @@ Section breaks use this [dinkus](https://en.wikipedia.org/wiki/Dinkus):
 
 ### Layout
 
-The site is a single centered column, like a page in a book. Spacing is done in one direction with `margin-top` on sibling elements.
+The site is a single centered column, like a page in a book. Spacing is done in one direction with `margin-block-start` on sibling elements.
 
 ### Elements
 
 The site has a few repeat elements.
 
-**Aside**: a callout with a left border.
+**Aside**: a callout with smaller, muted text on a gold-tinted background.
 
 <aside>This is an aside.</aside>
 
@@ -101,6 +101,13 @@ The site has a few repeat elements.
   <img src="/images/cute-ferris.png" alt="Cute Ferris the crab">
   <figcaption>Ferris by <a href="https://rustacean.net/">Karen Rustad Tölva</a>, CC0.</figcaption>
 </figure>
+
+**Tables**
+
+| Header  | Another header |
+| ------- | -------------- |
+| field 1 | something      |
+| field 2 | something else |
 
 ## Colophon
 

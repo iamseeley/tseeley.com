@@ -9,18 +9,19 @@
 
   --text-sm: 0.875rem;
   --text-lg: 1.25rem;
-  --text-xl: 2rem;
 
-  --content-width: 40rem;
+  --content-width: 36rem;
 
-  --color-bg: #1c1b1a;
-  --color-text: #e8e4dc;
-  --color-muted: #a8a196;
+  --hue: 50;
+
+  --color-bg: oklch(24% 0.02 var(--hue));
+  --color-surface: oklch(30% 0.025 var(--hue));
+  --color-muted: oklch(72% 0.025 65);
+  --color-text: oklch(92% 0.012 80);
   --color-accent: #e0b84a;
-  --color-surface: #2a2826;
-}
 
-/* Reset */
+  --border-thin: 1px;
+}
 
 *,
 *::before,
@@ -37,17 +38,15 @@ svg {
   max-width: 100%;
 }
 
-/* Base */
-
 html {
+  font-size: 112.5%;
   background-color: var(--color-bg);
 }
 
 body {
   color: var(--color-text);
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: Charter, "Bitstream Charter", "Sitka Text", Cambria, serif;
   line-height: 1.5;
-  -webkit-font-smoothing: antialiased;
   overflow-wrap: break-word;
 }
 
@@ -59,17 +58,13 @@ h4 {
   text-wrap: balance;
 }
 
-h1 {
-  font-size: var(--text-xl);
-}
-
 p {
   text-wrap: pretty;
 }
 
 code,
 pre {
-  font-family: ui-monospace, Menlo, Consolas, monospace;
+  font-family: ui-monospace, "Cascadia Code", "Source Code Pro", Menlo, Consolas, "DejaVu Sans Mono", monospace;
 }
 
 pre {
@@ -96,47 +91,28 @@ pre code {
   background-color: var(--color-surface);
 }
 
-table {
-  border-collapse: collapse;
-}
-
-th,
-td {
-  padding: var(--space-xs) var(--space-sm);
-  border-bottom: 1px solid var(--color-muted);
-  text-align: left;
-}
-
-:is(blockquote, aside) {
-  margin-inline: 0;
-  padding-inline-start: var(--space-md);
-}
-
 blockquote {
+  padding-inline-start: var(--space-md);
   font-style: italic;
 }
 
 aside {
+  padding: var(--space-md);
   font-size: var(--text-sm);
   color: var(--color-muted);
-  border-inline-start: 4px solid var(--color-surface);
-  padding-block: var(--space-md);
-}
-
-figure:has(blockquote) {
-  margin-inline: 0;
+  background-color: color-mix(in oklch, var(--color-accent) 8%, var(--color-bg));
 }
 
 figure:has(blockquote) figcaption {
   padding-inline-start: var(--space-md);
-  margin-top: var(--space-sm);
+  margin-block-start: var(--space-sm);
   font-size: var(--text-sm);
   color: var(--color-muted);
 }
 
 blockquote cite {
   display: block;
-  margin-top: var(--space-sm);
+  margin-block-start: var(--space-sm);
   font-size: var(--text-sm);
   font-style: normal;
   color: var(--color-muted);
@@ -146,15 +122,30 @@ blockquote cite::before {
   content: "— ";
 }
 
-hr {
-  border: none;
-  text-align: center;
-  margin: var(--space-xl) 0;
+table {
+  border-collapse: collapse;
 }
 
-hr:after {
+th {
+  background-color: var(--color-surface);
+}
+
+td,
+th {
+  padding: var(--space-xs) var(--space-sm);
+  border: var(--border-thin) solid var(--color-surface);
+}
+
+hr {
+  --flow-space: var(--space-xl);
+  border: none;
+  text-align: center;
+  margin-block-end: var(--space-xl);
+}
+
+hr::after {
   content: "* * *";
-  letter-spacing: var(--space-xs);
+  letter-spacing: 0.25em;
   color: var(--color-muted);
   font-size: var(--text-lg);
 }
@@ -163,45 +154,41 @@ hr:after {
   background-color: color-mix(in srgb, var(--color-accent) 20%, transparent);
 }
 
-/* Links: text color, underline on hover, dotted for external */
-
 a {
   color: inherit;
-  text-decoration: none;
   text-underline-offset: 0.2em;
+  text-decoration-thickness: 0.12em;
+  text-decoration-color: color-mix(in oklch, currentColor 45%, transparent);
+}
+
+a[rel~="external"] {
+  text-decoration-style: dotted;
+}
+
+:where(main) a {
+  color: var(--color-accent);
+}
+
+:where(
+    main :is(h1, h2, h3, h4),
+    .link-list,
+    .post-meta,
+    footer,
+    .post-nav,
+    .more
+  )
+  a {
+  color: inherit;
+  text-decoration-line: none;
 }
 
 a:hover,
 a:focus-visible {
+  text-underline-offset: 0.3em;
   text-decoration-line: underline;
-  text-decoration-thickness: 1px;
+  text-decoration-thickness: 0.16em;
+  text-decoration-color: currentColor;
 }
-
-a[rel~="external"]:is(:hover, :focus-visible) {
-  text-decoration-style: dotted;
-  text-decoration-thickness: 0.1em;
-}
-
-/* a[rel~="external"]::after { */
-/*   content: "↗"; */
-/*   font-size: 0.75em; */
-/*   margin-inline-start: 0.1em; */
-/* } */
-
-main a {
-  color: var(--color-accent);
-}
-
-main :is(h1, h2, h3, h4, h5, h6) a,
-.link-list a,
-.post-meta a,
-article > footer a,
-.post-nav a,
-.more a {
-  color: inherit;
-}
-
-/* Layout */
 
 body > :is(header, nav, main, footer) {
   max-width: var(--content-width);
@@ -223,15 +210,21 @@ body > footer {
 }
 
 .site-name {
+  display: inline-block;
   font-size: var(--text-lg);
-  font-weight: 700;
+  text-decoration: none;
+}
+
+.site-name svg {
+  height: 1.4em;
+  width: auto;
 }
 
 nav ul,
 .link-list,
 .socials {
-  list-style: none;
   padding: 0;
+  list-style: none;
 }
 
 nav ul {
@@ -240,25 +233,18 @@ nav ul {
   gap: var(--space-md);
 }
 
-.two-col {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 12px;
+:is(main, article) > * + * {
+  margin-block-start: var(--flow-space, var(--space-md));
 }
 
-/* Content flow */
+:is(h2, h3, h4) {
+  --flow-space: var(--space-lg);
+}
 
-:is(main, article) > * + *,
 .link-list li + li,
 article > footer > * + * {
-  margin-top: var(--space-md);
+  margin-block-start: var(--space-md);
 }
-
-:is(main, article) > * + :is(h2, h3, h4) {
-  margin-top: var(--space-lg);
-}
-
-/* Muted text */
 
 .link-list-desc,
 .post-meta {
@@ -266,23 +252,17 @@ article > footer > * + * {
   color: var(--color-muted);
 }
 
-/* Components */
-
 .link-list-desc {
   font-style: italic;
   margin-inline-start: var(--space-xs);
 }
 
-.link-list-date {
-  white-space: nowrap;
-}
-
 .post-meta {
-  margin-top: var(--space-xs);
+  margin-block-start: var(--space-xs);
 }
 
 article > footer {
-  margin-top: var(--space-xl);
+  --flow-space: var(--space-xl);
   color: var(--color-muted);
 }
 
@@ -296,13 +276,12 @@ article > footer {
 
 .post-nav {
   display: flex;
-  justify-content: space-between;
   gap: var(--space-md);
-  margin-top: var(--space-lg);
+  --flow-space: var(--space-lg);
 }
 
 .post-nav .next {
-  margin-left: auto;
+  margin-inline-start: auto;
   text-align: right;
 }
 
@@ -327,5 +306,5 @@ article > footer {
   margin-block-end: var(--space-sm);
 }
 .portrait + * {
-  margin-top: 0;
+  --flow-space: 0;
 }
