@@ -7,13 +7,31 @@ The site's [style guide](#style-guide) and [colophon](#colophon).
 
 ## Style Guide
 
-### Typography
+### Foundations
+
+#### Color
+
+|  | Token | Value | Used for |
+| - | ----- | ----- | -------- |
+| <span style="display: inline-block; width: 1.5em; height: 1.5em; vertical-align: middle; background: var(--color-bg)"></span> | `--color-bg` | `oklch(24% 0.02 50)` | page background |
+| <span style="display: inline-block; width: 1.5em; height: 1.5em; vertical-align: middle; background: var(--color-surface)"></span> | `--color-surface` | `oklch(30% 0.025 50)` | code, table headers |
+| <span style="display: inline-block; width: 1.5em; height: 1.5em; vertical-align: middle; background: var(--color-text)"></span> | `--color-text` | `oklch(92% 0.012 80)` | body text |
+| <span style="display: inline-block; width: 1.5em; height: 1.5em; vertical-align: middle; background: var(--color-muted)"></span> | `--color-muted` | `oklch(72% 0.025 65)` | dates, captions, asides |
+| <span style="display: inline-block; width: 1.5em; height: 1.5em; vertical-align: middle; background: var(--color-accent)"></span> | `--color-accent` | `#e0b84a` | links, highlights |
+
+#### Typography
 
 The site uses [Charter](https://en.wikipedia.org/wiki/Bitstream_Charter) for the body and the system monospace font for code. Text is sized relative to the browser's default font size.
 
 I use two relative text sizes: `sm: 0.875rem` and `lg: 1.25rem`.
 
-### Headings
+#### Layout
+
+The site is a single centered column, like a page in a book. Spacing is done in one direction with `margin-block-start` on sibling elements.
+
+### Text
+
+#### Headings
 
 Each page has one `h1`. I rarely go past `h3`.
 
@@ -25,15 +43,24 @@ Each page has one `h1`. I rarely go past `h3`.
 
 #### h4
 
-### Emphasis
+#### Emphasis
 
 This is _italic_ and this is **bold**. This is **_bold and italic_**.
 
 If I get something wrong, I'll ~~strike it through~~.
 
-### Lists
+#### Links
 
-### Unordered
+A link's underline indicates its destination:
+
+- **Internal links** get a solid underline, like [this link to posts](/posts/)
+- **External links** get a dotted underline, like [this link to djot](https://djot.net/)
+
+Links in body copy use the accent color and are always underlined; the underline thickens on hover. Other links inherit the color of the surrounding text and only show their underline on hover.
+
+#### Lists
+
+**Unordered**
 
 - 2x russet potato
 - carrots
@@ -42,7 +69,7 @@ If I get something wrong, I'll ~~strike it through~~.
 - 2x extra firm tofu
 - panko
 
-### Ordered
+**Ordered**
 
 1. Chop the veggies
 2. Sauté the onions
@@ -50,15 +77,6 @@ If I get something wrong, I'll ~~strike it through~~.
    1. Set out bowls of flour, egg, and panko
    2. Coat the tofu in each, in that order
 4. Fry the tofu
-
-### Links
-
-A link's underline indicates its destination:
-
-- **Internal links** get a solid underline, like [this link to posts](/posts/)
-- **External links** get a dotted underline, like [this link to djot](https://djot.net/)
-
-Links in body copy use the accent color and are always underlined; the underline thickens on hover. Other links inherit the color of the surrounding text and only show their underline on hover.
 
 ### Code
 
@@ -75,10 +93,6 @@ fn main() {
 Section breaks use this [dinkus](https://en.wikipedia.org/wiki/Dinkus):
 
 ---
-
-### Layout
-
-The site is a single centered column, like a page in a book. Spacing is done in one direction with `margin-block-start` on sibling elements.
 
 ### Elements
 
