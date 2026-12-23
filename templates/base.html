@@ -32,14 +32,16 @@
          aria-label="Thomas Seeley">{{<icon name="wordmark"/>}}</a>
     </header>
     {% set root = get_section(path="_index.md") %}
+    {% set here = current_path | default(value="") %}
     <nav>
       <ul>
         {% for sub in root.subsections %}
           {% set s = get_section(path=sub, metadata_only=true) %}
-          <li><a href="{{ s.redirect_to | default(value=s.permalink) }}">{{ s.title }}</a></li>
+          <li><a href="{{ s.redirect_to | default(value=s.permalink) }}" {% if here is starting_with(pat=s.path) %}aria-current="{% if here == s.path %}page{% else %}true{% endif %}"{% endif %}>{{ s.title }}</a></li>
         {% endfor %}
         {% for page in root.pages %}
-          <li><a href="{{ page.permalink }}">{{ page.title }}</a></li>
+          <li><a href="{{ page.permalink }}"
+   {% if here == page.path %}aria-current="page"{% endif %}>{{ page.title }}</a></li>
         {% endfor %}
       </ul>
     </nav>
