@@ -11,20 +11,18 @@ jobs:
     steps:
       - name: build and upload
         env:
-          KEY: ${{ secrets.SITE_DEPLOY_KEY }}
+          TOKEN: ${{ secrets.PAGES_TOKEN }}
           FLAKE: git+${{ github.server_url }}/${{ github.repository }}?rev=${{ github.sha }}
         run: |
           set -euo pipefail
           out=$(nix build --no-link --print-out-paths "$FLAKE")
 
-          dir=$(mktemp -d)
-          trap 'rm -rf "$dir"' EXIT
-          (umask 077; printf '%s\n' "$KEY" > "$dir/key")
-          # apps' host key, so the upload can't be redirected elsewhere
-          echo "origin.tseeley.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIE2MDNj8XBzhpiGvpwJpisdnmnK+nFxqcpct120UnB1k" > "$dir/known_hosts"
-
-          # nix sets every mtime to 1970, so compare contents rather than times
-          rsync -rlcz --delete --chmod=D755,F644 \
-            -e "ssh -i $dir/key -o IdentitiesOnly=yes -o UserKnownHostsFile=$dir/known_hosts" \
-            "$out/" site-tseeley@origin.tseeley.com:
+          # git-pages swaps the whole site for this archive in one step; it
+          # checks the token against the hash in DNS at
+          # _git-pages-challenge.origin.tseeley.com
+          tar -C "$out" --owner=0 --group=0 --mode=u+w -cf - . |
+            curl --fail-with-body -sS -X PUT \
+              -H "Authorization: Pages $TOKEN" \
+              -H "Content-Type: application/x-tar" \
+              --data-binary @- https://origin.tseeley.com/
           echo "published ${GITHUB_SHA:0:7} to origin.tseeley.com"
