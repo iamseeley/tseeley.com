@@ -215,6 +215,11 @@ body > nav {
 body > footer {
   padding-block: var(--space-xl) var(--space-lg);
   font-size: var(--text-sm);
+  color: var(--color-muted);
+}
+
+body > footer a:is(:hover, :focus-visible) {
+  color: var(--color-text);
 }
 
 .site-name {
@@ -299,11 +304,16 @@ article > footer {
   text-align: right;
 }
 
-.license {
+a.license {
   display: inline-flex;
   align-items: center;
   gap: var(--space-xs);
   vertical-align: middle;
+  background: none;
+}
+
+a.license:is(:hover, :focus-visible) {
+  padding-block-end: 0;
 }
 
 .license svg {
