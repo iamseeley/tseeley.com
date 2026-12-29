@@ -13,8 +13,8 @@ The site's [style guide](#style-guide) and [colophon](#colophon).
 
 |  | Token | Value | Used for |
 | - | ----- | ----- | -------- |
-| <span style="display: inline-block; width: 1.5em; height: 1.5em; vertical-align: middle; background: var(--color-bg)"></span> | `--color-bg` | `oklch(24% 0.02 50)` | page background |
-| <span style="display: inline-block; width: 1.5em; height: 1.5em; vertical-align: middle; background: var(--color-surface)"></span> | `--color-surface` | `oklch(30% 0.025 50)` | code, table headers |
+| <span style="display: inline-block; width: 1.5em; height: 1.5em; vertical-align: middle; background: var(--color-bg)"></span> | `--color-bg` | `oklch(24% 0.012 52)` | page background |
+| <span style="display: inline-block; width: 1.5em; height: 1.5em; vertical-align: middle; background: var(--color-surface)"></span> | `--color-surface` | `oklch(30% 0.015 52)` | code, asides, table headers |
 | <span style="display: inline-block; width: 1.5em; height: 1.5em; vertical-align: middle; background: var(--color-text)"></span> | `--color-text` | `oklch(92% 0.012 80)` | body text |
 | <span style="display: inline-block; width: 1.5em; height: 1.5em; vertical-align: middle; background: var(--color-muted)"></span> | `--color-muted` | `oklch(72% 0.025 65)` | dates, captions, asides |
 | <span style="display: inline-block; width: 1.5em; height: 1.5em; vertical-align: middle; background: var(--color-accent)"></span> | `--color-accent` | `#e0b84a` | links, highlights |
@@ -98,7 +98,7 @@ Section breaks use this [dinkus](https://en.wikipedia.org/wiki/Dinkus):
 
 The site has a few repeat elements.
 
-**Aside**: a callout with smaller, muted text on a gold-tinted background.
+**Aside**: a callout with smaller, muted text on the surface color.
 
 <aside>This is an aside.</aside>
 

@@ -12,10 +12,10 @@
 
   --content-width: 36rem;
 
-  --hue: 50;
+  --hue: 52;
 
-  --color-bg: oklch(24% 0.02 var(--hue));
-  --color-surface: oklch(30% 0.025 var(--hue));
+  --color-bg: oklch(24% 0.012 var(--hue));
+  --color-surface: oklch(30% 0.015 var(--hue));
   --color-muted: oklch(72% 0.025 65);
   --color-text: oklch(92% 0.012 80);
   --color-accent: #e0b84a;
@@ -64,7 +64,9 @@ p {
 
 code,
 pre {
-  font-family: ui-monospace, "Cascadia Code", "Source Code Pro", Menlo, Consolas, "DejaVu Sans Mono", monospace;
+  font-family:
+    ui-monospace, "Cascadia Code", "Source Code Pro", Menlo, Consolas,
+    "DejaVu Sans Mono", monospace;
 }
 
 pre {
@@ -100,7 +102,7 @@ aside {
   padding: var(--space-md);
   font-size: var(--text-sm);
   color: var(--color-muted);
-  background-color: color-mix(in oklch, var(--color-accent) 8%, var(--color-bg));
+  background-color: var(--color-surface);
 }
 
 figure:has(blockquote) figcaption {
@@ -165,7 +167,11 @@ a {
 
 a[rel~="external"] {
   text-decoration-line: none;
-  background: linear-gradient(to right, var(--underline-color) 50%, transparent 0)
+  background: linear-gradient(
+      to right,
+      var(--underline-color) 50%,
+      transparent 0
+    )
     0 100% / calc(2 * var(--underline-thickness)) var(--underline-thickness)
     repeat-x;
 }

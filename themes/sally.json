@@ -2,7 +2,7 @@
   "name": "sally",
   "type": "dark",
   "colors": {
-    "editor.background": "#382a23",
+    "editor.background": "#342c27",
     "editor.foreground": "#e8e4dc"
   },
   "tokenColors": [
