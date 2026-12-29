@@ -1,0 +1,6 @@
+# Served by git-pages on apps (Netlify _headers format). The policy lists what
+# pages may load: this site's own files, plus umami's script and its event
+# endpoint at stats.seeley.me. Update it when the site starts loading
+# something new, or browsers will block it.
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://stats.seeley.me; connect-src 'self' https://stats.seeley.me; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'self'; frame-ancestors 'none'
