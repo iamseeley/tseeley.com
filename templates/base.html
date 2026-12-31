@@ -7,7 +7,7 @@
     {% set meta_desc = page?.description or section?.description or config.description or "" %}
     {% set meta_url = page?.permalink or section?.permalink or config.base_url %}
     {% set meta_type = "article" if page else "website" %}
-    {% set og_image = get_url(path="images/flying.jpg") %}
+    {% set og_image = get_url(path="images/og.jpg") %}
     {{<meta title={meta_title} site={config.title} url={meta_url} image={og_image}
       description={meta_desc} type={meta_type} />}}
     {% block head %}
