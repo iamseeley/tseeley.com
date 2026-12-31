@@ -7,19 +7,25 @@ template = "blogroll.html"
 name = "Acko.net"
 url = "https://acko.net"
 feed_url = "https://acko.net/atom.xml"
-description = "Steven Wittens on graphics, math, design and assorted hacks."
+description = "A blog about random hacks, graphics and design, math and other ephemera."
 
 [[extra.blogroll]]
 name = "Alexander Obenauer"
 url = "https://alexanderobenauer.com"
 feed_url = "https://alexanderobenauer.com/assets/feed/rss.xml"
-description = "Independent research into the future of personal computing and the interfaces we think with."
+description = "Research into the future of personal computing and more."
+
+[[extra.blogroll]]
+name = "alexwlchan"
+url = "https://alexwlchan.net"
+feed_url = "https://alexwlchan.net/atom.xml"
+description = "Notes on technical problems, personal reflections and fun toys, from a developer who thinks a lot about archiving."
 
 [[extra.blogroll]]
 name = "Andrew Healey"
 url = "https://healeycodes.com"
 feed_url = "https://healeycodes.com/feed.xml"
-description = "Deep dives into compilers, interpreters, puzzle solvers and making programs fast."
+description = "Articles from a Vercel engineer who enjoys researching interesting questions and answers."
 
 [[extra.blogroll]]
 name = "apenwarr"
@@ -31,175 +37,193 @@ description = "Avery Pennarun, CEO of Tailscale, on networking, systems and the 
 name = "Armin Ronacher"
 url = "https://lucumr.pocoo.org"
 feed_url = "https://lucumr.pocoo.org/feed.xml"
-description = "The creator of Flask on Rust, Python, open source and programming with AI."
+description = "A personal blog about programming, games and random thoughts."
 
 [[extra.blogroll]]
 name = "ava's blog"
 url = "https://blog.avas.space"
 feed_url = "https://blog.avas.space/feed/"
-description = "Personal writing on tech, data protection law, media, health and small creative projects."
+description = "Documenting life, little projects, tech adventures and more."
+
+[[extra.blogroll]]
+name = "baby steps"
+url = "https://smallcultfollowing.com/babysteps/"
+feed_url = "https://smallcultfollowing.com/babysteps/index.xml"
+description = "Half-baked ideas, often about the Rust programming language."
 
 [[extra.blogroll]]
 name = "Bellingcat"
 url = "https://www.bellingcat.com"
 feed_url = "https://www.bellingcat.com/rss/"
-description = "Open-source investigations, plus guides to the techniques behind them."
+description = "The home of online investigations."
 
 [[extra.blogroll]]
 name = "Chase McCoy"
 url = "https://chsmc.org"
 feed_url = "https://chsmc.org/feed.xml"
-description = "A design engineer writing about the web and other creative technologies."
+description = "A blogger and design engineer who writes about the web and other creative technologies."
 
 [[extra.blogroll]]
 name = "Computer, Enhance!"
 url = "https://www.computerenhance.com"
 feed_url = "https://www.computerenhance.com/feed"
-description = "Casey Muratori's courses and interviews on performance-aware programming."
+description = "Programming courses and interviews, by Casey Muratori."
 
 [[extra.blogroll]]
 name = "Dan Luu"
 url = "https://danluu.com"
 feed_url = "https://danluu.com/atom.xml"
-description = "Data-driven essays on programming, performance, hiring and the tech industry."
+description = "Thoughts on areas that seem interesting but underappreciated."
 
 [[extra.blogroll]]
 name = "David Bushell"
 url = "https://dbushell.com"
 feed_url = "https://dbushell.com/merge/rss.xml"
-description = "Web design and front-end development, with a focus on standards, performance and accessibility."
+description = "Web design and front-end development (UK)."
 
 [[extra.blogroll]]
 name = "Derek Sivers"
 url = "https://sive.rs"
 feed_url = "https://sive.rs/en.atom"
-description = "Short essays on philosophy, culture and self-improvement, plus detailed book notes."
+description = "Thoughts on philosophy, culture and self-improvement."
 
 [[extra.blogroll]]
 name = "Devine Lu Linvega"
 url = "https://wiki.xxiivv.com/site/now.html"
 feed_url = "https://wiki.xxiivv.com/links/log.xml"
-description = "A journal from Hundred Rabbits: Uxn, esoteric computing, permacomputing and life on a sailboat."
+description = "A personal wiki of journal logs, project notes and curated pages of general knowledge."
 
 [[extra.blogroll]]
 name = "Digital Grove"
 url = "https://www.dgtlgrove.com"
 feed_url = "https://www.dgtlgrove.com/feed"
-description = "Ryan Fleury on building better computers and software."
+description = "Towards better computers, by Ryan Fleury."
 
 [[extra.blogroll]]
 name = "Domenic Denicola"
 url = "https://domenic.me"
 feed_url = "https://domenic.me/feed.xml"
-description = "A retired browser engineer on web standards, JavaScript, AI and life in Tokyo."
+description = "A recently retired software engineer who focused on web browser development and web standards."
 
 [[extra.blogroll]]
 name = "Educated Guesswork"
 url = "https://educatedguesswork.org"
 feed_url = "https://educatedguesswork.org/feed/feed.xml"
-description = "Eric Rescorla on tech, tech policy and security, and sometimes running."
+description = "Tech, tech policy, science fiction, running, or running tech."
 
 [[extra.blogroll]]
 name = "fasterthanli.me"
 url = "https://fasterthanli.me"
 feed_url = "https://fasterthanli.me/index.xml"
-description = "Amos Wenger's long-form articles and videos on Rust and how computers work."
+description = "Long, illustrated articles and videos by Amos Wenger."
 
 [[extra.blogroll]]
 name = "Geoffrey Litt"
 url = "https://geoffreylitt.com"
 feed_url = "https://www.geoffreylitt.com/feed.xml"
-description = "Malleable software, end-user programming and AI-assisted personal tools."
+description = "Malleable software and AI-assisted programming."
 
 [[extra.blogroll]]
 name = "Idle Words"
 url = "https://idlewords.com"
 feed_url = "https://idlewords.com/index.xml"
-description = "Maciej Cegłowski's long essays on tech, travel, space and politics."
+description = "Blog posts and short essays since 2002, mainly about travel and food."
 
 [[extra.blogroll]]
 name = "Ink & Switch"
 url = "https://www.inkandswitch.com"
 feed_url = "https://www.inkandswitch.com/index.xml"
-description = "An independent research lab working on local-first software, malleable software and tools for thought."
+description = "An independent research lab exploring the future of tools for thought."
 
 [[extra.blogroll]]
 name = "interfluidity"
 url = "https://www.interfluidity.com"
 feed_url = "https://www.interfluidity.com/unify-rss/all-blogs.rss"
-description = "Steve Randy Waldman on economics, finance and politics, across all his blogs."
+description = "Posts from all of Steve Randy Waldman's blogs."
 
 [[extra.blogroll]]
 name = "Julia Evans"
 url = "https://jvns.ca"
 feed_url = "https://jvns.ca/atom.xml"
-description = "Clear, curious explanations of how computers work: networking, Linux, git, CSS and more."
+description = "On deeply understanding the systems you use: the browser, the kernel, the network, your database."
 
 [[extra.blogroll]]
 name = "Kevin Lynagh"
 url = "https://kevinlynagh.com"
 feed_url = "https://kevinlynagh.com/feed.xml"
-description = "A UI designer's projects across software, electronics and woodworking."
+description = "A designer specializing in user interfaces for complex systems."
 
 [[extra.blogroll]]
 name = "macwright.com"
 url = "https://macwright.com"
 feed_url = "https://macwright.com/rss.xml"
-description = "Tom MacWright on software, maps, the web and what he's been reading."
+description = "The blog, projects and assorted output of Tom MacWright."
 
 [[extra.blogroll]]
 name = "Maggie Appleton"
 url = "https://maggieappleton.com"
 feed_url = "https://maggieappleton.com/rss.xml"
-description = "Visual essays and a digital garden on design, programming, AI and anthropology."
+description = "A digital garden of visual essays, notes and patterns about programming, design, anthropology and software."
+
+[[extra.blogroll]]
+name = "Martin Fowler"
+url = "https://martinfowler.com"
+feed_url = "https://martinfowler.com/feed.atom"
+description = "A website on building software effectively."
 
 [[extra.blogroll]]
 name = "matklad"
 url = "https://matklad.github.io"
 feed_url = "https://matklad.github.io/feed.xml"
-description = "Alex Kladov on Rust, Zig and the craft of software engineering."
-
-[[extra.blogroll]]
-name = "Michael Stapelberg"
-url = "https://michael.stapelberg.ch"
-feed_url = "https://michael.stapelberg.ch/feed.xml"
-description = "Go, Linux, home networking and tinkering, from the author of the i3 window manager."
-
-[[extra.blogroll]]
-name = "Mitchell Hashimoto"
-url = "https://mitchellh.com"
-feed_url = "https://mitchellh.com/feed.xml"
-description = "The HashiCorp co-founder on Ghostty, Zig and building software."
-
-[[extra.blogroll]]
-name = "Pete Millspaugh"
-url = "https://petemillspaugh.com"
-feed_url = "https://www.petemillspaugh.com/rss.xml"
-description = "A programmer's digital garden, with essays on programming, internet domains and ideas."
-
-[[extra.blogroll]]
-name = "Phil Eaton"
-url = "https://notes.eatonphil.com"
-feed_url = "https://notes.eatonphil.com/rss.xml"
-description = "Notes on databases, compilers and software development."
-
-[[extra.blogroll]]
-name = "samwho.dev"
-url = "https://samwho.dev"
-feed_url = "https://samwho.dev/rss.xml"
-description = "Sam Rose's interactive, visual explanations of programming concepts."
-
-[[extra.blogroll]]
-name = "Scripting News"
-url = "http://scripting.com"
-feed_url = "http://scripting.com/rss.xml"
-description = "Dave Winer, a pioneer of blogging and RSS, on the open web."
+description = "A programmer who loves simple code and programming languages."
 
 [[extra.blogroll]]
 name = "Maurycy's Blog"
 url = "https://maurycyz.com"
 feed_url = "https://maurycyz.com/index.xml"
 description = "I sometimes post stuff here"
+
+[[extra.blogroll]]
+name = "Michael Stapelberg"
+url = "https://michael.stapelberg.ch"
+feed_url = "https://michael.stapelberg.ch/feed.xml"
+description = "Articles about computers and programming, mostly focused on Linux."
+
+[[extra.blogroll]]
+name = "Mitchell Hashimoto"
+url = "https://mitchellh.com"
+feed_url = "https://mitchellh.com/feed.xml"
+description = "The co-founder of HashiCorp and creator of the Ghostty terminal emulator."
+
+[[extra.blogroll]]
+name = "Pete Millspaugh"
+url = "https://petemillspaugh.com"
+feed_url = "https://www.petemillspaugh.com/rss.xml"
+description = "Digital gardener, mostly writing about frontend-y web stuff."
+
+[[extra.blogroll]]
+name = "Phil Eaton"
+url = "https://notes.eatonphil.com"
+feed_url = "https://notes.eatonphil.com/rss.xml"
+description = "Notes on software development."
+
+[[extra.blogroll]]
+name = "samwho.dev"
+url = "https://samwho.dev"
+feed_url = "https://samwho.dev/rss.xml"
+description = "Visual and interactive guides to programming topics."
+
+[[extra.blogroll]]
+name = "Scripting News"
+url = "http://scripting.com"
+feed_url = "http://scripting.com/rss.xml"
+description = "Dave Winer, OG blogger, podcaster, developed first apps in many categories."
+
+[[extra.blogroll]]
+name = "Simon Willison"
+url = "https://simonwillison.net"
+feed_url = "https://simonwillison.net/atom/everything/"
+description = "An independent open source developer writing about LLMs, coding agents and AI security."
 
 [[extra.blogroll]]
 name = "taylor.town"
@@ -211,19 +235,19 @@ description = "Taylor Troesh's playful essays, experiments and side projects."
 name = "Ted Kaminski"
 url = "https://www.tedinski.com"
 feed_url = "https://www.tedinski.com/feed.xml"
-description = "Essays on software design, written alongside a book in progress."
+description = "A software design book writing project."
 
 [[extra.blogroll]]
 name = "thesephist"
 url = "https://thesephist.com"
 feed_url = "https://thesephist.com/index.xml"
-description = "Linus Lee on knowledge tools, AI interfaces and creative work."
+description = "Software research, creative work, community, and the life in between."
 
 [[extra.blogroll]]
 name = "Unsung"
 url = "https://unsung.aresluna.org"
 feed_url = "https://unsung.aresluna.org/feed.xml"
-description = "Marcin Wichary on the small, overlooked details of user interface design."
+description = "A blog about software craft and quality."
 +++
 
 Sites I enjoy reading.
